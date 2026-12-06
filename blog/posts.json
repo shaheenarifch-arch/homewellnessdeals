@@ -114,5 +114,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.25
+  },
+  {
+    "keyword": "wall display frame for lego ideas set",
+    "title": "Wall Display Frame for LEGO Ideas Set: Fixes & Checks",
+    "description": "Struggling to display a finished LEGO build? Learn causes, quick checks and fixes for a wall display frame for LEGO Ideas set before mounting.",
+    "file": "wall-display-frame-for-lego-ideas-set.html",
+    "date": "2026-12-06",
+    "archetype": "problem_solution",
+    "archetype_confidence": 0.57,
+    "risk_level": "medium",
+    "requires_human_review": true,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.7
   }
 ]
