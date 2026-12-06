@@ -128,5 +128,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.7
+  },
+  {
+    "keyword": "how to replace merv filter in furnace",
+    "title": "How to Replace MERV Filter in Furnace: Simple Guide",
+    "description": "Learn how to replace MERV filter in furnace: find the size, match airflow arrow, seat the filter, and avoid common mistakes with this clear step guide.",
+    "file": "how-to-replace-merv-filter-in-furnace.html",
+    "date": "2026-12-06",
+    "archetype": "how_to",
+    "archetype_confidence": 0.81,
+    "risk_level": "medium",
+    "requires_human_review": true,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.25
   }
 ]
