@@ -163,5 +163,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.71
+  },
+  {
+    "keyword": "house dehumidifier for whole home humidity control",
+    "title": "House Dehumidifier for Whole Home Humidity Control: Guide",
+    "description": "Learn how a house dehumidifier for whole home humidity control works, how to size one, and what to verify before buying. A guide for US homeowners.",
+    "file": "house-dehumidifier-for-whole-home-humidity-control.html",
+    "date": "2026-12-21",
+    "archetype": "authority_guide",
+    "archetype_confidence": 0.55,
+    "risk_level": "medium",
+    "requires_human_review": true,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.55
   }
 ]
