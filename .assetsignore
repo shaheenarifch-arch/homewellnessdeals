@@ -1,0 +1,9 @@
+# Files Cloudflare must not publish. Help: https://developers.cloudflare.com/workers/static-assets/binding/#ignoring-assets
+.git
+.github
+.assetsignore
+wrangler.jsonc
+scripts
+*.ps1
+*.py
+README*
