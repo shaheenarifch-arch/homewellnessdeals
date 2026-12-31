@@ -1,0 +1,12 @@
+// Cloudflare Workers settings for homewellnessdeals.com (static files only).
+// "404-page" shows 404.html when an address does not exist. The file also lets
+// preview builds of pull requests work (same setup as curated4her.com).
+// Help: https://developers.cloudflare.com/workers/static-assets/routing/static-site-generation/
+{
+  "name": "homewellnessdeals",
+  "compatibility_date": "2026-10-30",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page"
+  }
+}
