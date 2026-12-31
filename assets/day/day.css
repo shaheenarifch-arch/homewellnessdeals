@@ -75,6 +75,7 @@ body:has(.amz-bar:not([hidden])) .clock{bottom:88px}
 .two{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(40px,7vw,120px);margin-top:clamp(50px,7vw,96px)}
 .faq h2{margin-bottom:18px}.faq details{border-top:1px solid #a9afc4}.faq summary{cursor:pointer;padding:15px 0;font-weight:500;font-size:1.08rem}.faq details p{margin:0 0 18px;max-width:58ch}
 .news form label{display:block;font-weight:500;margin-bottom:6px}.news form div{display:flex;gap:8px}.news input[type=email]{flex:1;min-width:0;min-height:50px;border:1px solid #5f6478;background:#fff;border-radius:4px;padding:0 14px;font:inherit;color:#1c1e2e}.news button{min-height:50px;padding:0 22px;border:0;border-radius:4px;background:#1c1e2e;color:#fff}.ok{min-height:1.5em;margin:10px 0 0}
+.signup iframe{display:block;width:100%;height:150px;border:0}
 .studio{margin-top:clamp(50px,7vw,96px);margin-bottom:36px}.studio a{display:block;padding:26px 28px;background:#d4dbf0;text-decoration:none;border-radius:4px}.studio b{display:block;font:600 1.25rem/1.3 var(--slab)}.studio span{display:block;margin-top:4px}
 
 footer{background:#101830;color:#d5dcf2;padding:clamp(50px,6vw,84px) var(--gut) 120px;font-size:1rem}
