@@ -1,6 +1,6 @@
 /* A day at home: home page only. Each room has its own light, from dawn to night. */
-@font-face{font-family:"Hepta Slab";src:url(/assets/fonts/hepta-slab-latin-wght-normal.woff2) format("woff2");font-weight:1 900;font-display:swap}
-@font-face{font-family:"Radio Canada";src:url(/assets/fonts/radio-canada-latin-wght-normal.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Hepta Slab";src:url(../fonts/hepta-slab-latin-wght-normal.woff2) format("woff2");font-weight:1 900;font-display:swap}
+@font-face{font-family:"Radio Canada";src:url(../fonts/radio-canada-latin-wght-normal.woff2) format("woff2");font-weight:300 700;font-display:swap}
 :root{--ink:#1c1e2e;--ground:#eceef4;--gut:clamp(18px,4.4vw,72px);--slab:"Hepta Slab",Rockwell,"Roboto Slab",serif;--sans:"Radio Canada",system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:#101830;color:var(--ink);font:400 17px/1.55 var(--sans);overflow-x:clip}
